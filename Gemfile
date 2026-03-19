@@ -22,7 +22,7 @@ gem "solid_cable"
 
 
 
-gem "bcrypt", "~> 3.1.18"
+gem "bcrypt", "~> 3.1.22"
 gem "jwt", "~> 2.7"
 gem "rack-cors"
 
